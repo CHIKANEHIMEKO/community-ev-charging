@@ -1,0 +1,11 @@
+/static/**
+!/static
+__pycache__
+.vscode
+db.sqlite3
+
+# secrets / keys
+/celery-with-django-main/firestore_doc/thousandrivermoon-firebase.json
+/celery-with-django-main/firestore_doc/google_sheet.json
+
+start.txt
